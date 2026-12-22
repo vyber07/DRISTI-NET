@@ -1,0 +1,3 @@
+{
+  "install": "bash -euo pipefail -c 'test -x .venv/bin/python || python3 -m venv .venv; .venv/bin/python -m pip install -q --no-input --disable-pip-version-check -c apps/api/constraints.txt -r apps/api/requirements-dev.txt -r apps/api/requirements-kafka.txt -r apps/api/requirements-ledger.txt; npm --prefix apps/web ci --no-audit --no-fund && npm --prefix apps/web run build'"
+}
